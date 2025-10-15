@@ -1,0 +1,13 @@
+<%- include("partials/head.ejs") %>
+
+    <h1>ToDo list: new task</h1>
+    <form action="/tasks" method="POST">
+        <label placeholder="Name of task" for="title">
+            Task Title:
+        </label>
+        <input  class="input is-link" type="text" name="title" id="title" required>
+        <button type="submit" class="button is-link is-focused"">Add Task</button>
+    </form> 
+    <a href="/tasks" class="button is-hovered">Back to list</a>   
+     
+<%- include("partials/footer.ejs") %>
